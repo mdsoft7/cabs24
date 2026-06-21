@@ -1,0 +1,371 @@
+/* =============================================
+   ADMIN PANEL - Responsive CSS
+   Cabs24 Admin - Mobile-First Responsive Overrides
+   ============================================= */
+
+/* ── Base Responsive Improvements ── */
+.page-content {
+    padding: 20px 16px 60px;
+}
+
+/* ── Mobile Sidebar Overlay ── */
+@media (max-width: 991.98px) {
+    /* Sidebar overlay */
+    .app-menu.navbar-menu {
+        position: fixed;
+        top: 0;
+        left: -300px;
+        width: 280px;
+        height: 100vh;
+        z-index: 1050;
+        transition: left 0.3s ease;
+        box-shadow: 4px 0 25px rgba(0,0,0,0.3);
+    }
+    
+    body.sidebar-open .app-menu.navbar-menu {
+        left: 0;
+    }
+
+    /* Main content full width */
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+    
+    /* Page content spacing */
+    .page-content {
+        padding: 16px 12px 60px;
+    }
+    
+    /* Header adjustments */
+    .navbar-header {
+        padding: 0 12px;
+    }
+    
+    /* Logo in header */
+    .navbar-brand-box.horizontal-logo img {
+        max-height: 32px !important;
+    }
+    
+    /* Profile dropdown text */
+    .topbar-user .text-start {
+        display: none !important;
+    }
+}
+
+/* ── Tables on Mobile ── */
+@media (max-width: 767.98px) {
+    /* Make tables scrollable */
+    .table-responsive {
+        margin: 0 -12px;
+        padding: 0 12px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    /* Compact table cells */
+    .table th,
+    .table td {
+        padding: 10px 12px;
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+    
+    .table th {
+        font-size: 0.72rem;
+        letter-spacing: 0.3px;
+    }
+
+    /* Card body on mobile */
+    .card-body {
+        padding: 16px 14px;
+    }
+
+    /* Page title */
+    .page-title-box {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 8px;
+    }
+    .page-title-box h4 {
+        font-size: 1.1rem;
+    }
+    .breadcrumb {
+        display: none;
+    }
+
+    /* Search/filter forms */
+    .row.g-3.mb-4 {
+        gap: 10px;
+    }
+    .row.g-3.mb-4 > [class*="col-md"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    /* Alert messages */
+    .alert {
+        font-size: 0.85rem;
+        padding: 10px 14px;
+    }
+    
+    /* Buttons */
+    .btn-sm {
+        padding: 4px 10px;
+        font-size: 0.75rem;
+    }
+    .btn-label .label-icon {
+        padding: 4px 8px;
+    }
+    
+    /* Badge */
+    .badge {
+        font-size: 0.65rem;
+        padding: 3px 6px;
+    }
+    
+    /* Dashboard stat cards */
+    .dash-stat-card .card-body {
+        padding: 14px 16px;
+    }
+    .dash-stat-card .stat-value {
+        font-size: 1.4rem;
+    }
+    .dash-stat-card .icon-box {
+        width: 42px;
+        height: 42px;
+        font-size: 1.2rem;
+    }
+}
+
+/* ── Small Mobile (< 480px) ── */
+@media (max-width: 479.98px) {
+    .page-content {
+        padding: 12px 8px 60px;
+    }
+    
+    .card-body {
+        padding: 12px 10px;
+    }
+    
+    /* Stack form elements */
+    .row.g-3 > [class*="col-"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    /* Header items */
+    .header-item {
+        padding: 0 4px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 12px;
+        font-size: 0.75rem;
+    }
+}
+
+/* ── Admin Form Pages (Create/Edit) ── */
+@media (max-width: 767.98px) {
+    /* Form rows */
+    .row.mb-3 > [class*="col-md"],
+    .row.mb-3 > [class*="col-lg"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    /* Form labels */
+    .form-label {
+        font-size: 0.82rem;
+        margin-bottom: 4px;
+    }
+    
+    /* Form controls */
+    .form-control,
+    .form-select {
+        font-size: 0.88rem;
+        padding: 8px 12px;
+    }
+    
+    /* Select2 */
+    .select2-container {
+        width: 100% !important;
+    }
+    
+    /* Form actions */
+    .d-flex.gap-2 {
+        flex-wrap: wrap;
+    }
+    .d-flex.gap-2 .btn {
+        flex: 1;
+        min-width: 120px;
+    }
+}
+
+/* ── Admin Booking Show Page ── */
+@media (max-width: 991.98px) {
+    .row > [class*="col-lg-4"],
+    .row > [class*="col-lg-8"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    /* Map containers */
+    .map-container,
+    iframe[src*="maps"] {
+        height: 250px !important;
+    }
+    
+    /* Info rows */
+    .d-flex.align-items-center {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    
+    /* Modals */
+    .modal-dialog {
+        margin: 10px;
+        max-width: calc(100% - 20px);
+    }
+    .modal-body {
+        padding: 16px;
+    }
+}
+
+/* ── Driver Management ── */
+@media (max-width: 767.98px) {
+    /* Driver cards */
+    .avatar-md {
+        width: 48px;
+        height: 48px;
+    }
+    .avatar-sm {
+        width: 36px;
+        height: 36px;
+    }
+    
+    /* Status toggle buttons */
+    .form-check-input[type="checkbox"] {
+        min-width: 40px;
+    }
+}
+
+/* ── Cars Management ── */
+@media (max-width: 767.98px) {
+    /* Car image in table */
+    .table img {
+        max-width: 60px;
+        height: auto;
+    }
+    
+    /* Price columns */
+    .text-end {
+        text-align: right !important;
+        white-space: nowrap;
+    }
+}
+
+/* ── Dashboard Responsive ── */
+@media (max-width: 991.98px) {
+    .row > [class*="col-xl-3"] {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .row > [class*="col-xl-3"],
+    .row > [class*="col-sm-6"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .section-header {
+        font-size: 0.72rem;
+    }
+}
+
+/* ── Pagination ── */
+@media (max-width: 575.98px) {
+    .pagination {
+        flex-wrap: wrap;
+        gap: 4px;
+        justify-content: center;
+    }
+    .page-link {
+        padding: 4px 10px;
+        font-size: 0.78rem;
+    }
+    .d-flex.justify-content-end {
+        justify-content: center !important;
+    }
+}
+
+/* ── Select2 Mobile Fix ── */
+@media (max-width: 767.98px) {
+    .select2-dropdown {
+        width: 100% !important;
+    }
+    .select2-container--bootstrap-5 .select2-selection {
+        min-height: 38px;
+        font-size: 0.88rem;
+    }
+}
+
+/* ── Print Styles ── */
+@media print {
+    .app-menu, #page-topbar, .customizer-setting,
+    #back-to-top, .btn, .offcanvas {
+        display: none !important;
+    }
+    .main-content {
+        margin-left: 0 !important;
+    }
+    .page-content {
+        padding: 0 !important;
+    }
+}
+
+/* ── Smooth Transitions ── */
+.app-menu.navbar-menu,
+.main-content,
+.page-content {
+    transition: all 0.3s ease;
+}
+
+/* ── Touch-friendly Improvements ── */
+@media (hover: none) and (pointer: coarse) {
+    .nav-link,
+    .btn,
+    .dropdown-item {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+    
+    .table td,
+    .table th {
+        padding: 12px;
+    }
+    
+    .form-control,
+    .form-select {
+        min-height: 44px;
+    }
+}
+
+/* ── Safe Area for Notch Devices ── */
+@supports (padding: max(0px)) {
+    .page-content {
+        padding-left: max(16px, env(safe-area-inset-left));
+        padding-right: max(16px, env(safe-area-inset-right));
+    }
+    .navbar-header {
+        padding-left: max(12px, env(safe-area-inset-left));
+        padding-right: max(12px, env(safe-area-inset-right));
+    }
+}
